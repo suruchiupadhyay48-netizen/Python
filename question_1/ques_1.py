@@ -1,0 +1,1 @@
+#1. Write a program to check whether a number entered by the user is positive, negative, or zero.

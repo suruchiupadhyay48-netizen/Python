@@ -1,136 +1,161 @@
-#---------------- if-else ---------------------
-'''
-#Q1. Check Even or Odd Number
-#Write a program to check whether a number is even or odd
 
-num = int(input("Enter a number:"))
+# ==================================================
+# Python If-Else Practice Questions
+# Author: Suruchi Upadhyay
+# Topic: Conditional Statements
+# ==================================================
+
+
+# Q1. Check Even or Odd Number
+
+num = int(input("Enter a number: "))
 
 if num % 2 == 0:
-  print("Even number")
+    print("Even Number")
 else:
-  print("Odd number")
-'''
-'''
+    print("Odd Number")
 
-#Q2. Check Positive, Negative or Zero
 
-num = int(input("Enter a number:"))
+# ==================================================
+
+
+# Q2. Check Positive, Negative or Zero
+
+num = int(input("Enter a number: "))
 
 if num > 0:
-  print("Positive")
+    print("Positive Number")
 elif num < 0:
-  print("Negative")
+    print("Negative Number")
 else:
-  print("Zeero")
-'''
-'''
-#Q3. Find the Greatest Number Between Two Numbers
+    print("Zero")
 
-a = 40
-b = 30
+
+# ==================================================
+
+
+# Q3. Find the Greatest Number Between Two Numbers
+
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
 
 if a > b:
- print("A is greater")
+    print("A is greater")
+elif b > a:
+    print("B is greater")
 else:
- print("B is greater")
-'''
-'''
-#Q4. Check Voting Eligibility
+    print("Both numbers are equal")
 
-num = int(input("Enter the number:"))
 
-if num >= 18:
-  print("eligible for vote")
+# ==================================================
+
+
+# Q4. Check Voting Eligibility
+
+age = int(input("Enter your age: "))
+
+if age >= 18:
+    print("Eligible for Voting")
 else:
-  print("not eligible")
-'''
-'''
-#Q5. Check Password
- 
-user = "suruchi"
+    print("Not Eligible for Voting")
+
+
+# ==================================================
+
+
+# Q5. Check Username and Password
+
+username = "suruchi"
 password = "python123"
 
- 
-user_password = input("Enter the password:")
-user_name = input("Enter the name:")
+user_name = input("Enter your username: ")
+user_password = input("Enter your password: ")
 
-if user == user_name and password == user_password:
-  print("login successdul")
+if username == user_name and password == user_password:
+    print("Login Successful")
 else:
-  print("wrong password")
-'''
-'''
-#Q6. Student Pass or Fail
-#passing marks  are = 40
+    print("Invalid Username or Password")
 
-marks = int(input("Enter the Number:"))
+
+# ==================================================
+
+
+# Q6. Check Student Pass or Fail
+
+# Passing Marks = 40
+
+marks = int(input("Enter your marks: "))
+
 if marks >= 40:
-   print("pass")
+    print("Pass")
 else:
-   print("fail")
-'''
-'''
-#Q7. Check Divisibility by 5
+    print("Fail")
 
-num = int(input("Enter the number"))
 
-if num %5 == 0 :
-  print("divisible by 5")
+# ==================================================
+
+
+# Q7. Check Divisibility by 5
+
+num = int(input("Enter a number: "))
+
+if num % 5 == 0:
+    print("Divisible by 5")
 else:
-  print("this is not divisible")
-'''
-'''
-#Q8. 8.	Write a program to calculate a student's grade based on marks: A for 90+, B for 75–89, Cfor 60–74, D for 40–59, otherwise Fail.
+    print("Not Divisible by 5")
 
-mark = int(input("Enter the mark:"))
 
-if mark >= 90:
-  print("Grade A")
-elif mark >75:
-  print("Grade B")
-elif mark >60:
-  print("Grade C")
-elif mark >40:
-  print("Grade D")
+# ==================================================
+
+
+# Q8. Calculate Student Grade
+
+marks = int(input("Enter your marks: "))
+
+if marks >= 90:
+    print("Grade A")
+elif marks >= 75:
+    print("Grade B")
+elif marks >= 60:
+    print("Grade C")
+elif marks >= 40:
+    print("Grade D")
 else:
-  print("Fail")
-'''
-'''
-#Q9.Write a program to find the greatest among three numbers.
+    print("Fail")
 
-a = 10
-b = 25
-c = 15
+
+# ==================================================
+
+
+# Q9. Find the Greatest Among Three Numbers
+
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+c = int(input("Enter third number: "))
 
 if a > b and a > c:
-    print("A is greatest")
+    print("A is Greatest")
 elif b > a and b > c:
-    print("B is greatest")
+    print("B is Greatest")
+elif c > a and c > b:
+    print("C is Greatest")
 else:
-    print("C is greatest")
-'''
-'''
-a = 30
-b = 50
-c = 90
-num1 = int(input("Enter the number:"))
-num2 = int(input("Enter the number:"))
-num3 = int(input("Enter the number:"))
+    print("Some numbers are equal or all numbers are equal")
 
-if num1 > a:
- print("greater number hai")
-elif num2 > b:
- print("greater number hai")
-elif num3 > c:
- print("greater number hai")
-else:
- print(small)
-'''
-#10.Write a program to check whether a year is a leap year.
 
-year = int(input("Enter year:"))
+# ==================================================
+
+
+# Q10. Check Leap Year
+
+year = int(input("Enter a year: "))
 
 if year % 400 == 0 or (year % 4 == 0 and year % 100 != 0):
     print("Leap Year")
 else:
-   print("Not a Leap Year")
+    print("Not a Leap Year")
+
+
+# ==================================================
+# End of If-Else Practice
+# ==================================================

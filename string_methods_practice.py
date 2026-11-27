@@ -3,6 +3,7 @@ name = "Suruchi Upadhyay"
 print(len(name))
 name = "  priya Malhotra  "
 print(len(name))
+#output 
 
 #2- lower() method:-   The lower method convert all character into lowercase latters.
 name = "SURUCHI UPADHYAY"
