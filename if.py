@@ -123,7 +123,7 @@ for i in range(0,3):
 list=(2,5,7,6,7,1)
 '''
 #print(list[0])
-for i in range(0,list.__len__()):
+for i in range(0,3):
  print(list[i])
 # print()
 '''

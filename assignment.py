@@ -82,7 +82,19 @@ else:
 '''
 '''
 #7.Write a program to calculate the electricity bill using these slabs: first 100 units at ■5/unit, next 100 units at ■7/unit, and units above 200 at ■10/unit.
-'''
+
+units = int(input("Enter units: "))
+ 
+if units <= 100:
+   bill = units * 5
+elif units <= 200:
+   bill = 
+
+
+
+
+
+
 '''
 #8.Write a program to check whether a person is eligible to vote. Accept age as input and display an appropriatemessage
 
@@ -96,9 +108,9 @@ else:
 
 #9.Write a simple calculator using if-elif-else. Accept two numbers and an operator (+, -, *, /). Handle division byzero.
 
-num1= int(input("Enter num: "))#2
-op = input("Enter operator: ")
-num2= int(input("Enter num: "))#4
+num1= int(input("Enter num: "))
+op = input("Enter operator: "))
+num2= int(input("Enter num: "))
 
 if op == '+':
    sum= num1 + num2
