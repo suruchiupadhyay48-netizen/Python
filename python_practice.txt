@@ -1,0 +1,6 @@
+for i in range(0,5):
+    f=5
+    for j in range(0,f)
+      f -=1
+        print("*",end="")
+    print()
