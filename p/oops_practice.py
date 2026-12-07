@@ -122,38 +122,61 @@
 
 # Q10. Final Challenge – Bank Class
 
-class Bank:
-    def __init__(self,account_holder,account_no,balance):
-        self.account_holder=account_holder
-        self.account_no=account_no
-        self.balance=balance
+# class Bank:
+#     def __init__(self,account_holder,account_no,balance):
+#         self.account_holder=account_holder
+#         self.account_no=account_no
+#         self.balance=balance
 
-    def check_balance(self):#account detail chek krni hai 
-        print(self.account_holder)
-        print(self.account_no)
-        print(self.balance)
-
-
-    def deposit(self,amount): #paisa deposit krna 
-        self.balance=self.balance+amount
-        print("after deposit",self.balance)
+#     def check_balance(self):#account detail chek krni hai 
+#         print(self.account_holder)
+#         print(self.account_no)
+#         print(self.balance)
 
 
-    def withdraw(self,amount): #paisa withdraw krna 
-        if amount <= self.balance:
-            self.balance = self.balance-amount
-            print("After Withdraw:",self.balance)
-        else:
-            print("Insufficient Balance")
+#     def deposit(self,amount): #paisa deposit krna 
+#         self.balance=self.balance+amount
+#         print("after deposit",self.balance)
+
+
+#     def withdraw(self,amount): #paisa withdraw krna 
+#         if amount <= self.balance:
+#             self.balance = self.balance-amount
+#             print("After Withdraw:",self.balance)
+#         else:
+#             print("Insufficient Balance")
         
-    #object create krna 
-s1=Bank("Ruchi",101,5000)
+#     #object create krna 
+# s1=Bank("Ruchi",101,5000)
 
-#method call krna
-s1.check_balance
-s1.deposit(2000)
-s1.withdraw(3000)
+# #method call krna
+# s1.check_balance
+# s1.deposit(2000)
+# s1.withdraw(3000)
 
+
+
+class Dmart:
+    def __init__(self, customer_id, customer_name, total_purchase):
+        self.customer_id = customer_id
+        self.customer_name = customer_name
+        self.total_purchase = total_purchase
+
+    def discount(self):
+        if self.total_purchase >= 5000:
+            discount = self.total_purchase * 10 / 100
+            final_amount = self.total_purchase - discount
+
+            print("Discount:", discount)
+            print("Final Amount:", final_amount)
+
+        else:
+            print("No Discount")
+            print("Final Amount:", self.total_purchase)
+
+
+customer1 = Dmart(101, "Suruchi", 6000)
+customer1.discount()
 
 
 
