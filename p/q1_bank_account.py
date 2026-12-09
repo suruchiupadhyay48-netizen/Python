@@ -24,7 +24,7 @@ class BankAccount:
             print("Updated Balance",self.balance)
         else:
             print("Enter valid amount")
-
+            print('------------------------------------')
     def withdrawl(self):
         user = int(input("Enter the amount"))
         if user >0:
@@ -37,13 +37,32 @@ class BankAccount:
         else:
             print("Plz Enter valid amount")
     def check_balance(self):
-        print("total current balance",self.balance)
+         print("total current balance",self.balance)
 
+         print('----------------------------------------')
 
-    
 
 user_data= BankAccount("suruchi",12345,50000)
-print(user_data.holder_name,user_data.account_number,user_data.balance)
+
+while True:
+    print("Welcome your BanckAccount")
+    print("Press 1. Deposite money")
+    print("Press 2. Withdrawl money")
+    print("press 3. Check balance")
+    print("Press 4. Exite")
+
+    choice = int(input("Enter your choice: "))
+
+    if choice == 1:
+        user_data.deposite()
+    elif choice == 2:
+        user_data.withdrawl()
+    elif choice == 3:
+        user_data.check_balance()
+    elif choice == 4:
+        print("=====Exite=====")
+        
+
 
 user_data.deposite()
 user_data.withdrawl()
