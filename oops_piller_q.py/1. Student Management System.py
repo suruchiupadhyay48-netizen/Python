@@ -12,9 +12,10 @@ class Student:
 
     def display_details(self):
         print("=========Student details=========")
+        print("Student Name =",self.name)
         print("Roll_number =",self.roll_number)
         print("Marks =" ,self.marks)
-        print("Student Name =",self.name)
+       
 
     def calculate_grade(self):
         if self.marks>90 and self.marks <100:
@@ -26,7 +27,7 @@ class Student:
         elif self.marks>40:
             print("Grade = D Grade")
         else:
-            print("chal bhak yha se :")
+            print("bchha your are fail  :")
 
 s1=Student("Suruchi",1,95)
 s2=Student("Komal",2,50)

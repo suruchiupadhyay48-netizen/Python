@@ -9,18 +9,30 @@
 # • Display a helpful message if a book is missing or already borrowed.
 
 class Book:
-    def __init__(self,title,aurthor,is_available):
+    def __init__(self,title,author,is_available):
         self.title=title
-        self.aurthor=aurthor
+        self.author=author
         self.is_available=is_available
 
 class Library:
     def __init__(self):
         self.books = []
+    #add book
     def add_book(self,book):
         self.books.append(book)
         print(book.title,"Book added successfully")
-        
+
+    #show available books
+    def show_availble_books(self):
+        found = False
+
+        for book in self.books:
+            if book.is
 
 
 
+
+
+
+
+b1=Book()

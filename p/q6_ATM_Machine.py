@@ -13,9 +13,26 @@
 class ATM:
     def __init__(self,balance):
         self.__balance=balance 
-    def get_balance(self):
-        return  self.__balance
+    
 
-    def deposit(self,amount)
+    def deposit(self,amount):
+        self.__balance = self.__balance+amount
+        print("Deposit amount successfully",amount)
+        print("Updated balance",self.__balance)
+
+    def withdrawal(self,amount):
+        if amount<=self.__balance:
+            print("Withdrawal successfully",amount)
+        else:
+            print("Insufficient balance")
+
+    
+
+atm = ATM(5000)
+
+atm.deposit(5000)
+atm.withdrawal(3000)
+
+print("Finale Balance:",atm.get_balance())
 
     
