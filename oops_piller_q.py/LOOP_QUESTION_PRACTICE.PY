@@ -20,48 +20,65 @@
 # for i in range(1,11):
 #     print(f"{user} * {i} = {user*i}")
 
-# Q4. Advanced – Nested Loop
-# Nested loop ka use karke ye pattern print karo:
-# *
-# **
-# ***
-# ****
-# *****
+# user1 = int(input("Enter a number :"))
+# user2 = int(input("Enter a number :"))
+# for j in range(user1,user2+1):
+#     print('======================')
 
-for i in range(1,6):
-    for j in range(i):
-        print("*",end="")
-    print()
-
-# Q5. Advanced – Logic Building
-# Ek list di gayi hai:
-# numbers = [10, 25, 30, 45, 50, 65, 70, 85]
-
-
-# Loop ka use karke:
-# 1. Even numbers print karo.
-# 2. Odd numbers print karo.
-# 3. Even numbers ka total sum nikalo.
-# 4. Even aur odd numbers ki counting nikalo.
-
-number=  [10, 25, 30, 45, 50, 65, 70, 85]
-total = 0
-Even_count = 0
-Odd_Count = 0
-
-for i in number:
-    if i %2 == 0:
-        total += i
-        Even_count += 1
-        print(i,"=","Even")
-    else:
-        Odd_Count += 1
-        print(i,"=","Odd")
-
-print("Even Sum:", total)
-print("Even Count:",Even_count)
-print("Odd Count:", Odd_Count)        
+#     for i in range(1,11):
+#      print(j, "*", i , "=", j*i)
     
+#     print()
+
+ 
+
+
+# # Q4. Advanced – Nested Loop
+# # Nested loop ka use karke ye pattern print karo:
+# # *
+# # **
+# # ***
+# # ****
+# # *****
+
+# for i in range(1,6):
+#     for j in range(i):
+#         print("*",end="")
+#     print()
+
+# # Q5. Advanced – Logic Building
+# # Ek list di gayi hai:
+# # numbers = [10, 25, 30, 45, 50, 65, 70, 85]
+
+
+# # Loop ka use karke:
+# # 1. Even numbers print karo.
+# # 2. Odd numbers print karo.
+# # 3. Even numbers ka total sum nikalo.
+# # 4. Even aur odd numbers ki counting nikalo.
+
+# number=  [10, 25, 30, 45, 50, 65, 70, 85]
+# total = 0
+# Even_count = 0
+# Odd_Count = 0
+
+# for i in number:
+#     if i %2 == 0:
+#         total += i
+#         Even_count += 1
+#         print(i,"=","Even")
+#     else:
+#         Odd_Count += 1
+#         print(i,"=","Odd")
+
+# print("Even Sum:", total)
+# print("Even Count:",Even_count)
+# print("Odd Count:", Odd_Count)        
+    
+
+s=[0,5,8]
+s.append([5,8])
+print(len(s))
 
         
 

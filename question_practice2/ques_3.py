@@ -7,10 +7,10 @@ for i in range(1,5):
  num = int(input("enter a number :"))
  if num%2 == 0:
    count = count + 1
-   
+   print(num,"even")
  else:
    count2 = count2 + 1
-   
-print(count,num,"even")
-print(count2,num,"odd")
+   print(num,"odd")
+print(count,"even")
+print(count2,"odd")
 
