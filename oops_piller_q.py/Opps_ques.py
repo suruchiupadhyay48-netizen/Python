@@ -120,3 +120,15 @@ print("****List of Products*****")
 # 5. Bike par 5% extra service charge.
 # 6. Truck par 20% extra service charge.
 # Concept: Abstraction + Inheritance + Polymorphism.
+
+class Vehicle:
+    def __init__(self,vehicle_name,rent_per_day):
+        self.vehicle_name=vehicle_name
+        self.rent_per_day=rent_per_day
+
+    def calculate_rent(self,days):
+        return self.rent_per_day * days
+
+class Car(Vehicle):
+    def 
+ 

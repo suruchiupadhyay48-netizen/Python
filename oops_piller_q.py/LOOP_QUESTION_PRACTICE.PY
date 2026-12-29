@@ -76,10 +76,26 @@
 # print("Odd Count:", Odd_Count)        
     
 
-s=[0,5,8]
-s.append([5,8])
-print(len(s))
+# Q1. Armstrong Number
+# User se ek number input lo aur check karo ki woh Armstrong number hai ya nahi.
 
+# Example: 153
+ 
+user = int(input("Enter a number :"))
+
+total = 0
+temp = user
+power = len(str(user))
+
+while temp > 0:
+    digit = temp % 10
+    total = total + digit ** power
+    temp = temp // 10
+
+if total == user:
+    print("Armstrong Number")
+else:
+    print("Not Arstrong Number") 
         
 
 

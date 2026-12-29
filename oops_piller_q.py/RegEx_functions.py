@@ -38,10 +38,10 @@
 # result = re.findall(r'\D+',name) #any non digit
 # print(result) 
 
-# import re
-# email = "suruchiupadhyay@456_$#gamil.com"
-# result = re.findall(r'\S+',email) #
-# print(result)
+import re
+email = "Ajeet@mishra.com7878"
+result = re.findall(r'@(.+?com)',email) #
+print(result)
 
 # #re.sub():- kisi matching pattern ko dusre text se replace krna.
 
